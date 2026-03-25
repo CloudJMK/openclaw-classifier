@@ -1,0 +1,1796 @@
+{
+  "ABCya Support Cases": {
+    "Accessibility": [],
+    "Cancel": [],
+    "Games": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Nav update": [],
+    "Notification Center": [],
+    "Payment Questions": [],
+    "Paywall Frustration": [],
+    "Refund": [],
+    "Screener": [],
+    "Signing in": [],
+    "Troubleshooting": [],
+    "Videos": []
+  },
+  "AREngi cases": {
+    "Classlink": [],
+    "Clever": [],
+    "Failed Bundle Overflow": [],
+    "Failed File Issues": [],
+    "Failed Num Changes": [],
+    "Fall Setup": [],
+    "Feedback": [],
+    "Filtering": [],
+    "Google SSO": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Initial Setup": [],
+    "Manual Sync": [],
+    "New Semester Sync": [],
+    "Roster Issues": [],
+    "SFTP Reset": [],
+    "SPAM": [],
+    "SSO": [],
+    "Student Status": [],
+    "Teacher Status": []
+  },
+  "Autoclosed cases": {
+    "Fall Setup": [],
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "SPAM": []
+  },
+  "Billing Cases": {
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Internal/No Info": [],
+    "Roster": [],
+    "SPAM": [],
+    "Signing in": []
+  },
+  "Contracts Cases": {
+    "Account Changes": [
+      "Increase Brainzy seats",
+      "Renewal",
+      "Replacing Profile",
+      "Verify Email"
+    ],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Classrooms": [
+      "Privacy",
+      "Purchase Orders"
+    ],
+    "Data Privacy/Vendor Requests": [],
+    "Data Request": [],
+    "Feedback": [
+      "Analytics",
+      "App",
+      "Data swap",
+      "Middle School Resources",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "GDPR": [],
+    "HSBC": [
+      "Homeschool Planet"
+    ],
+    "IXL Auto Email": [
+      "Product Features",
+      "Renewal",
+      "Training",
+      "Onboarding"
+    ],
+    "Insurance Renewal Requests": [],
+    "Integration": [],
+    "PO": [],
+    "RFP/Proposal": [],
+    "Sales": [],
+    "School": [],
+    "School Licenses": [],
+    "Site License": [],
+    "Spark Studio": [],
+    "Unsubscribe_Deletion": []
+  },
+  "Custom Exam Partner": {
+    "ETC": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "NJE": [],
+    "SPAM": []
+  },
+  "DMG Support Cases": {
+    "Account Changes": [
+      "Increase Brainzy seats",
+      "Renewal",
+      "Replacing Profile",
+      "Verify Email"
+    ],
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Classrooms": [
+      "Privacy",
+      "Purchase Orders"
+    ],
+    "Feedback/Product Requests": [
+      "App",
+      "Dark Mode",
+      "Marketing"
+    ],
+    "IXL Auto Email": [
+      "Product Features",
+      "Renewal",
+      "Training",
+      "Onboarding"
+    ],
+    "Incompletes/Duplicates": [
+      "iOS Memberships"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "IXL Customer",
+      "Quotes"
+    ],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "Problem": [
+      "Analytics",
+      "App",
+      "Bug/Technical Issue",
+      "Data swap",
+      "issue-otherunknown",
+      "Question Error",
+      "Signing In"
+    ],
+    "Question": [
+      "Analytics",
+      "App",
+      "Curriculum",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In",
+      "Training"
+    ],
+    "Refund": [
+      "Legal Action"
+    ],
+    "Signing in": [
+      "Google",
+      "Password Reset"
+    ],
+    "Suggestions - Current Entry": [],
+    "Suggestions - New Entry": [],
+    "Typo/Error": [],
+    "Unsubscribe": [],
+    "Unsubscribe_Deletion": []
+  },
+  "Dictionary.com Cases": {
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Feedback/Product Requests": [
+      "App",
+      "Marketing"
+    ],
+    "IXL Auto Email": [
+      "Product Features",
+      "Training",
+      "Onboarding"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "Quotes"
+    ],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "Problem": [
+      "Analytics",
+      "App",
+      "Bug/Technical Issue",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "Question": [
+      "Analytics",
+      "App",
+      "Curriculum",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In",
+      "Training"
+    ],
+    "Signing in": [],
+    "Suggestions - Current Entry": [],
+    "Suggestions - New Entry": [],
+    "Training": [],
+    "Typo/Error": [],
+    "Unsubscribe": [],
+    "Unsubscribe_Deletion": []
+  },
+  "Direct Cases": {
+    "Fall Setup": [],
+    "Fall Setup Reversal": [],
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "SPAM": []
+  },
+  "EM/CD Cases": {
+    "Fall Setup": [],
+    "Fall Setup Reversal": [],
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "SPAM": []
+  },
+  "Education.com Support Cases": {
+    "Account Changes": [
+      "Increase Brainzy seats"
+    ],
+    "Cancel": [],
+    "Evan Moore / TFB": [],
+    "Feedback/Product Requests": [
+      "Posted",
+      "Progress Tracker/Assessments"
+    ],
+    "GDPR": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "Escalations",
+      "Sales Tax Refund",
+      "Winback"
+    ],
+    "Payment Questions": [],
+    "Refund": [
+      "Escalations",
+      "Multiple Accounts"
+    ],
+    "School Licenses": [],
+    "Signing in": [],
+    "Training": [],
+    "Troubleshooting": [
+      "Bug/Technical Issue",
+      "Posted"
+    ]
+  },
+  "Engineering Cases": {
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "SPAM": []
+  },
+  "Fluencia Support Cases": {
+    "Account Changes": [
+      "Replacing Profile"
+    ],
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Feedback/Product Requests": [
+      "App",
+      "Marketing"
+    ],
+    "HSBC": [
+      "Homeschool Planet"
+    ],
+    "IXL Auto Email": [
+      "Product Features",
+      "Training",
+      "Onboarding"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "Quotes"
+    ],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "Problem": [
+      "Analytics",
+      "App",
+      "Bug/Technical Issue",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "Question": [
+      "Analytics",
+      "App",
+      "Curriculum",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In",
+      "Training"
+    ],
+    "Refund": [
+      "Legal Action"
+    ],
+    "Signing in": [],
+    "Unsubscribe": [],
+    "Unsubscribe_Deletion": []
+  },
+  "FrenchDictionary.com": {
+    "Account Changes": [
+      "Increase Brainzy seats",
+      "Renewal",
+      "Replacing Profile",
+      "Verify Email"
+    ],
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Classrooms": [
+      "Privacy",
+      "Purchase Orders"
+    ],
+    "Feedback/Product Requests": [
+      "App",
+      "Dark Mode",
+      "Marketing"
+    ],
+    "IXL Auto Email": [
+      "Product Features",
+      "Renewal",
+      "Training",
+      "Onboarding"
+    ],
+    "Incompletes/Duplicates": [
+      "iOS Memberships"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "IXL Customer",
+      "Quotes"
+    ],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "Problem": [
+      "Analytics",
+      "App",
+      "Bug/Technical Issue",
+      "Data swap",
+      "issue-otherunknown",
+      "Question Error",
+      "Signing In"
+    ],
+    "Question": [
+      "Analytics",
+      "App",
+      "Curriculum",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In",
+      "Training"
+    ],
+    "Refund": [
+      "Legal Action"
+    ],
+    "Signing in": [
+      "Google",
+      "Password Reset"
+    ],
+    "Suggestions - Current Entry": [],
+    "Suggestions - New Entry": [],
+    "Typo/Error": [],
+    "Unsubscribe": [],
+    "Unsubscribe_Deletion": []
+  },
+  "HomeSchoolMath.com CS": {
+    "Account Changes": [
+      "Replacing Profile"
+    ],
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Cancel - automation": [],
+    "HSBC": [
+      "Homeschool Planet"
+    ],
+    "IXL Auto Email": [
+      "Product Features",
+      "Training",
+      "Onboarding"
+    ],
+    "Incompletes/Duplicates": [
+      "iOS Memberships"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "Quotes"
+    ],
+    "Packages": [
+      "Flexible package",
+      "Foreign Languages",
+      "International SC/SS",
+      "School add-on",
+      "Spanish only",
+      "Want two editions in one"
+    ],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "Refund": [
+      "Legal Action"
+    ],
+    "SPAM": [],
+    "Signing in": [],
+    "Training": []
+  },
+  "IXL Account Services": {
+    "Auto Roster Workflow": [],
+    "Fall Setup": [],
+    "Fall Setup Reversal": [],
+    "Feedback": [
+      "issue-otherunknown"
+    ],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "PO": [],
+    "Refund": [
+      "Escalations"
+    ],
+    "Roster": [],
+    "SPAM": [],
+    "Troubleshooting": [
+      "Account Changes",
+      "issue-calendar",
+      "Classroom Memberships",
+      "ClassWallet",
+      "Password Reset"
+    ],
+    "Unsubscribe": []
+  },
+  "IXL Family Cases": {
+    "Account Changes": [
+      "International Currencies",
+      "Replacing Profile"
+    ],
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Cancel - automation": [],
+    "Homeschool": [],
+    "IXL Auto Email": [
+      "Product Features",
+      "Training",
+      "Onboarding"
+    ],
+    "Incompletes/Duplicates": [
+      "Fraud",
+      "iOS Memberships"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "Discount/Trial Request",
+      "Quotes"
+    ],
+    "Packages": [
+      "Diagnostic only",
+      "Flexible package",
+      "Foreign Languages",
+      "International SC/SS",
+      "School add-on",
+      "Spanish only",
+      "Want two editions in one"
+    ],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "ClassWallet",
+      "Homeschool Planet",
+      "Manual Receipts/Invoices",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "Refund": [
+      "Fraud",
+      "Legal Action"
+    ],
+    "SPAM": [],
+    "Signing in": [],
+    "Training": []
+  },
+  "IXL French Language": {
+    "Account Changes": [],
+    "App/iTunes": [
+      "Change to web"
+    ],
+    "Cancel": [],
+    "Cancel - automation": [],
+    "HSBC": [
+      "Homeschool Planet"
+    ],
+    "Incompletes/Duplicates": [],
+    "Membership": [
+      "Quotes"
+    ],
+    "Packages": [
+      "Flexible package",
+      "Foreign Languages",
+      "International SC/SS",
+      "School add-on",
+      "Want two editions in one"
+    ],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders"
+    ],
+    "Refund": [],
+    "SPAM": [],
+    "Signing in": [],
+    "Training": [],
+    "Trials": []
+  },
+  "IXL Inside Sales": {
+    "AP College Board": [],
+    "Accessibility": [],
+    "Account Changes": [
+      "Increase Brainzy seats",
+      "Renewal",
+      "Replacing Profile",
+      "Verify Email"
+    ],
+    "Activate Account": [],
+    "App": [],
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Auto Roster Workflow": [],
+    "Ban": [],
+    "Basic Version": [],
+    "Bowl": [],
+    "Bug Bounty": [],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Cancel - automation": [],
+    "Classes": [],
+    "Classlink": [],
+    "Classroom License": [],
+    "Clever": [],
+    "Data Privacy/Vendor Requests": [],
+    "Desktop Edition": [],
+    "Dictionary": [],
+    "ETC": [],
+    "Failed Bundle Overflow": [],
+    "Failed File Issues": [],
+    "Failed Num Changes": [],
+    "Fall Setup": [],
+    "Fall Setup Reversal": [],
+    "Features": [],
+    "Feedback": [
+      "Analytics",
+      "App",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "Feedback/Product Requests": [
+      "App",
+      "Marketing"
+    ],
+    "Filtering": [],
+    "GDPR": [],
+    "Games": [],
+    "Google SSO": [],
+    "HSBC": [
+      "Homeschool Planet"
+    ],
+    "Homeschool/Family Pack": [],
+    "IP Block": [],
+    "IXL Auto Email": [
+      "Product Features",
+      "Renewal",
+      "Training",
+      "Onboarding"
+    ],
+    "Incompletes/Duplicates": [
+      "iOS Memberships"
+    ],
+    "Information": [],
+    "Initial Setup": [],
+    "Internal/No Info": [],
+    "Jam": [],
+    "Lists": [],
+    "Manual Sync": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "IXL Customer",
+      "Quotes"
+    ],
+    "Multiplication.com": [],
+    "Multiplication.com - Product Question": [],
+    "Multiplication.com - Request for Pricing": [],
+    "Multiplication.com - Technical Question": [],
+    "NJE": [],
+    "Nav update": [],
+    "New Semester Sync": [],
+    "Notification Center": [],
+    "Onboarding": [],
+    "Other Products": [],
+    "PO": [],
+    "Packages": [
+      "Flexible package",
+      "Foreign Languages",
+      "International SC/SS",
+      "School add-on",
+      "Spanish only",
+      "Want two editions in one"
+    ],
+    "Partnerships": [],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "Premium Version": [],
+    "Problem": [
+      "Analytics",
+      "App",
+      "Bug/Technical Issue",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "Question": [
+      "Analytics",
+      "App",
+      "Curriculum",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In",
+      "Training"
+    ],
+    "Quizzes": [],
+    "Quotes": [],
+    "Refund": [
+      "Legal Action"
+    ],
+    "Renewals": [],
+    "Roster": [],
+    "Roster Import": [],
+    "Roster Issues": [],
+    "SFTP Reset": [],
+    "SPAM": [],
+    "SSO": [],
+    "Sales": [],
+    "Scheduling request": [],
+    "School": [],
+    "School Licenses": [],
+    "Screener": [],
+    "Signing in": [],
+    "Site License": [],
+    "Student": [],
+    "Student Status": [],
+    "Teacher": [],
+    "Teacher Status": [],
+    "Test Prep": [],
+    "Training": [],
+    "Trial extension request": [],
+    "Trials": [],
+    "Troubleshooting": [
+      "Account Changes",
+      "Additional Subjects",
+      "Affiliate requests",
+      "Bug/Technical Issue",
+      "Cancel",
+      "Classroom Memberships",
+      "Payment options"
+    ],
+    "Unsubscribe": [],
+    "Unsubscribe_Deletion": [],
+    "Videos": []
+  },
+  "IXL Live": {
+    "Accessibility": [],
+    "Games": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Nav update": [],
+    "Notification Center": [],
+    "Quizzes": [],
+    "Screener": [],
+    "Unsubscribe": [],
+    "Videos": []
+  },
+  "IXL Membership Cases": {
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Information": [],
+    "SPAM": [],
+    "Scheduling request": [],
+    "Trial extension request": []
+  },
+  "IXL TS Cases": {
+    "Co-Teaching": [],
+    "Common Assessments": [],
+    "Focus Mode": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Jam": [],
+    "Math Benchmark": [],
+    "Math Screener": [],
+    "Quiz Library": [],
+    "Reading Screener": [],
+    "Spark Studio": [],
+    "Takeoff": [],
+    "Translation Support": []
+  },
+  "IXL TS L1 Cases": {
+    "Internal/No Info": [],
+    "Roster": [],
+    "SPAM": [],
+    "Signing in": [],
+    "Takeoff": [],
+    "Unsubscribe": []
+  },
+  "Ingl\u00e9s.com Support Cases": {
+    "Account Changes": [
+      "Increase Brainzy seats",
+      "Renewal",
+      "Replacing Profile",
+      "Verify Email"
+    ],
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Classrooms": [
+      "Privacy",
+      "Purchase Orders"
+    ],
+    "Feedback/Product Requests": [
+      "App",
+      "Dark Mode",
+      "Marketing"
+    ],
+    "IXL Auto Email": [
+      "Product Features",
+      "Renewal",
+      "Training",
+      "Onboarding"
+    ],
+    "Incompletes/Duplicates": [
+      "iOS Memberships"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "IXL Customer",
+      "Quotes"
+    ],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "Problem": [
+      "Analytics",
+      "App",
+      "Bug/Technical Issue",
+      "Data swap",
+      "issue-otherunknown",
+      "Question Error",
+      "Signing In"
+    ],
+    "Question": [
+      "Analytics",
+      "App",
+      "Curriculum",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In",
+      "Training"
+    ],
+    "Refund": [
+      "Legal Action"
+    ],
+    "Signing in": [
+      "Google",
+      "Password Reset"
+    ],
+    "Unsubscribe": [],
+    "Unsubscribe_Deletion": []
+  },
+  "Investigation cases": {
+    "Fall Setup": [],
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "SPAM": []
+  },
+  "Live Event": {
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Information": [],
+    "Live Event": [
+      "Troubleshooting",
+      "Onboarding",
+      "Audio",
+      "Video",
+      "Unable to Join Session",
+      "Session Freezing"
+    ],
+    "Salesforce Support": [
+      "Feature Requests",
+      "Account",
+      "Opportunity",
+      "Subscription",
+      "Report",
+      "Integration",
+      "Permission",
+      "Troubleshooting"
+    ],
+    "Scheduling request": []
+  },
+  "MedSpanish Support Cases": {
+    "Account Changes": [
+      "Increase Brainzy seats",
+      "Renewal",
+      "Replacing Profile",
+      "Verify Email"
+    ],
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Classrooms": [
+      "Purchase Orders"
+    ],
+    "Feedback/Product Requests": [
+      "App",
+      "Marketing"
+    ],
+    "HSBC": [
+      "Homeschool Planet"
+    ],
+    "IXL Auto Email": [
+      "Product Features",
+      "Renewal",
+      "Training",
+      "Onboarding"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "IXL Customer",
+      "Quotes"
+    ],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "Problem": [
+      "Analytics",
+      "App",
+      "Bug/Technical Issue",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "Question": [
+      "Analytics",
+      "App",
+      "Curriculum",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In",
+      "Training"
+    ],
+    "Refund": [
+      "Legal Action"
+    ],
+    "Signing in": [],
+    "Unsubscribe": [],
+    "Unsubscribe_Deletion": []
+  },
+  "Multiplication.com Support Cases": {
+    "Account Changes": [
+      "Renewal",
+      "Verify Email"
+    ],
+    "Activate Account": [],
+    "Cancel": [],
+    "Features": [],
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Renewal",
+      "Onboarding"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "IXL Customer"
+    ],
+    "PO": [],
+    "Payment Questions": [],
+    "Quotes": [],
+    "Refund": [],
+    "SPAM": [],
+    "Troubleshooting": []
+  },
+  "PLS Cases": {
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Information": [],
+    "SPAM": [],
+    "Scheduling request": []
+  },
+  "PO Portal Submissions": {
+    "Feedback": [
+      "Analytics",
+      "App",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "IXL Auto Email": [
+      "Product Features",
+      "Renewal",
+      "Training",
+      "Onboarding"
+    ],
+    "Information": [],
+    "SPAM": [],
+    "Scheduling request": []
+  },
+  "QB TS Cases": {
+    "Feedback": [],
+    "Problem": [],
+    "Question": [],
+    "SPAM": []
+  },
+  "QB TS L1 Cases": {
+    "Internal/No Info": [],
+    "Roster": [],
+    "SPAM": [],
+    "Signing in": []
+  },
+  "QW Account Cases": {
+    "Feedback": [],
+    "Internal/No Info": [],
+    "Roster": [],
+    "SPAM": []
+  },
+  "QW TS Cases": {
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Problem": [],
+    "Question": [],
+    "SPAM": []
+  },
+  "Questionnaire Support": {
+    "Accessibility": [],
+    "Games": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Nav update": [],
+    "Notification Center": [],
+    "Screener": [],
+    "Videos": []
+  },
+  "RS School Support": {
+    "Auto Roster Workflow": [],
+    "Data Privacy/Vendor Requests": [],
+    "Data Request": [],
+    "Fall Setup": [],
+    "Fall Setup Reversal": [],
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Integration": [],
+    "RFP/Proposal": [],
+    "SPAM": []
+  },
+  "Rosetta Stone Membership": {
+    "HSBC": [
+      "Homeschool Planet"
+    ],
+    "Homeschool/Family Pack": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "Quotes"
+    ],
+    "SPAM": []
+  },
+  "SMS Membership Cases": {
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Information": [],
+    "SPAM": [],
+    "Scheduling request": [],
+    "Trial extension request": []
+  },
+  "Sales Support Cases": {
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Internal/No Info": [],
+    "Roster": [],
+    "SPAM": [],
+    "Signing in": []
+  },
+  "SalesHelp Cases": {
+    "Advance Temporary Access": [],
+    "Cancellation/Payment Adjustment": [],
+    "Delayed Invoice Date": [],
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Information": [],
+    "Non-Standard Payment Terms": [],
+    "SPAM": [],
+    "Scheduling request": []
+  },
+  "Salesforce Cases": {
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Information": [],
+    "Salesforce Support": [
+      "Feature Requests",
+      "Account",
+      "Opportunity",
+      "Subscription",
+      "Report",
+      "Integration",
+      "Permission",
+      "Troubleshooting"
+    ],
+    "Scheduling request": []
+  },
+  "SpanishDict Support Cases": {
+    "Account Changes": [
+      "Increase Brainzy seats",
+      "Renewal",
+      "Replacing Profile",
+      "Verify Email"
+    ],
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Classrooms": [
+      "Privacy",
+      "Purchase Orders"
+    ],
+    "Feedback/Product Requests": [
+      "App",
+      "Dark Mode",
+      "Marketing"
+    ],
+    "IXL Auto Email": [
+      "Product Features",
+      "Renewal",
+      "Training",
+      "Onboarding"
+    ],
+    "Incompletes/Duplicates": [
+      "iOS Memberships"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "IXL Customer",
+      "Quotes"
+    ],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "Problem": [
+      "Analytics",
+      "App",
+      "Bug/Technical Issue",
+      "Data swap",
+      "issue-otherunknown",
+      "Question Error",
+      "Signing In"
+    ],
+    "Question": [
+      "Analytics",
+      "App",
+      "Curriculum",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In",
+      "Training"
+    ],
+    "Refund": [
+      "Legal Action"
+    ],
+    "Signing in": [
+      "Google",
+      "Password Reset"
+    ],
+    "Suggestions - Current Entry": [],
+    "Suggestions - New Entry": [],
+    "Typo/Error": [],
+    "Unsubscribe": [],
+    "Unsubscribe_Deletion": []
+  },
+  "Study Plan Support Cases": {
+    "ACT": [],
+    "FAST": [],
+    "FastBridge": [],
+    "ILEARN": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "MAP": [],
+    "PreACT": [],
+    "SAT": [],
+    "Star": [],
+    "i-Ready": []
+  },
+  "StudySpanish.com Support Cases": {
+    "Account Changes": [
+      "Increase Brainzy seats",
+      "Renewal",
+      "Replacing Profile",
+      "Verify Email"
+    ],
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Classrooms": [
+      "Purchase Orders"
+    ],
+    "Feedback/Product Requests": [
+      "App",
+      "Marketing"
+    ],
+    "HSBC": [
+      "Homeschool Planet"
+    ],
+    "IXL Auto Email": [
+      "Product Features",
+      "Renewal",
+      "Training",
+      "Onboarding"
+    ],
+    "Internal/No Info": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "IXL Customer",
+      "Quotes"
+    ],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "Problem": [
+      "Analytics",
+      "App",
+      "Bug/Technical Issue",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "Question": [
+      "Analytics",
+      "App",
+      "Curriculum",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In",
+      "Training"
+    ],
+    "Refund": [
+      "Legal Action"
+    ],
+    "Signing in": [],
+    "Unsubscribe": [],
+    "Unsubscribe_Deletion": []
+  },
+  "Visual Thesaurus TS Cases": {
+    "Account Changes": [],
+    "Cancel": [],
+    "Desktop Edition": [],
+    "Feedback": [
+      "Analytics",
+      "App",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Question": [
+      "Analytics",
+      "App",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "Refund": [],
+    "SPAM": [],
+    "Signing in": [],
+    "Troubleshooting": []
+  },
+  "Vocab Membership Cases": {
+    "Feedback": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Information": [],
+    "SPAM": [],
+    "Scheduling request": [],
+    "Trial extension request": []
+  },
+  "Vocab TS Cases": {
+    "Accounts": [],
+    "Ban": [],
+    "Bowl": [],
+    "Bug Bounty": [],
+    "Cancel": [],
+    "Data Privacy/Vendor Requests": [],
+    "Feedback": [
+      "Analytics",
+      "App",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "GDPR": [],
+    "IXL Auto Email": [
+      "Onboarding"
+    ],
+    "Internal/No Info": [],
+    "Onboarding": [],
+    "Question": [
+      "Analytics",
+      "App",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "Quotes": [],
+    "Refund": [],
+    "Renewals": [],
+    "SPAM": [],
+    "SSO": [],
+    "School": [],
+    "Signing in": [],
+    "Troubleshooting": []
+  },
+  "Words.com Cases": {
+    "ACT": [],
+    "AP College Board": [],
+    "Accessibility": [],
+    "Account Changes": [
+      "Increase Brainzy seats",
+      "Renewal",
+      "Replacing Profile",
+      "Verify Email"
+    ],
+    "Accounts": [],
+    "Activate Account": [],
+    "App": [],
+    "App/iTunes": [
+      "Change to web",
+      "How to sign up",
+      "Mobile Limbo"
+    ],
+    "Auto Roster Workflow": [],
+    "Ban": [],
+    "Basic Version": [],
+    "Bowl": [],
+    "Bug Bounty": [],
+    "Cancel": [
+      "iOS Memberships",
+      "remove cc info",
+      "Turn Off Automatic Renewal"
+    ],
+    "Cancel - automation": [],
+    "Classes": [],
+    "Classlink": [],
+    "Classroom License": [],
+    "Classrooms": [
+      "Privacy",
+      "Purchase Orders"
+    ],
+    "Clever": [],
+    "Co-Teaching": [],
+    "Common Assessments": [],
+    "Data Privacy/Vendor Requests": [],
+    "Data Request": [],
+    "Desktop Edition": [],
+    "Dictionary": [],
+    "ETC": [],
+    "FAST": [],
+    "Failed Bundle Overflow": [],
+    "Failed File Issues": [],
+    "Failed Num Changes": [],
+    "Fall Setup": [],
+    "Fall Setup Reversal": [],
+    "FastBridge": [],
+    "Features": [],
+    "Feedback": [
+      "Analytics",
+      "App",
+      "Data swap",
+      "Middle School Resources",
+      "issue-otherunknown",
+      "Signing In"
+    ],
+    "Feedback/Product Requests": [
+      "App",
+      "Dark Mode",
+      "Marketing"
+    ],
+    "Filtering": [],
+    "Focus Mode": [],
+    "GDPR": [],
+    "Games": [],
+    "Google SSO": [],
+    "HSBC": [
+      "Homeschool Planet"
+    ],
+    "Homeschool/Family Pack": [],
+    "IP Block": [],
+    "IXL Auto Email": [
+      "Product Features",
+      "Renewal",
+      "Training",
+      "Onboarding"
+    ],
+    "Incompletes/Duplicates": [
+      "iOS Memberships"
+    ],
+    "Information": [],
+    "Initial Setup": [],
+    "Integration": [],
+    "Internal/No Info": [],
+    "Jam": [],
+    "Lists": [],
+    "MAP": [],
+    "Manual Sync": [],
+    "Math Benchmark": [],
+    "Math Screener": [],
+    "Membership": [
+      "Affiliate requests",
+      "Archived account",
+      "Data swap",
+      "IXL Customer",
+      "Quotes"
+    ],
+    "Multiplication.com": [],
+    "Multiplication.com - Product Question": [],
+    "Multiplication.com - Request for Pricing": [],
+    "Multiplication.com - Technical Question": [],
+    "NJE": [],
+    "Nav update": [],
+    "New Semester Sync": [],
+    "Notification Center": [],
+    "Onboarding": [],
+    "Other Products": [],
+    "PO": [],
+    "Packages": [
+      "Flexible package",
+      "Foreign Languages",
+      "International SC/SS",
+      "School add-on",
+      "Spanish only",
+      "Want two editions in one"
+    ],
+    "Partnerships": [],
+    "Payment Questions": [
+      "Alternative Payments/RFP",
+      "Homeschool Planet",
+      "Purchase Orders",
+      "Tax"
+    ],
+    "PreACT": [],
+    "Premium Version": [],
+    "Problem": [
+      "Analytics",
+      "App",
+      "Bug/Technical Issue",
+      "Data swap",
+      "issue-otherunknown",
+      "Question Error",
+      "Signing In"
+    ],
+    "Question": [
+      "Analytics",
+      "App",
+      "Curriculum",
+      "Data swap",
+      "issue-otherunknown",
+      "Signing In",
+      "Training"
+    ],
+    "Quiz Library": [],
+    "Quizzes": [],
+    "Quotes": [],
+    "RFP/Proposal": [],
+    "Reading Screener": [],
+    "Refund": [
+      "Legal Action"
+    ],
+    "Renewals": [],
+    "Roster": [],
+    "Roster Import": [],
+    "Roster Issues": [],
+    "SAT": [],
+    "SFTP Reset": [],
+    "SPAM": [],
+    "SSO": [],
+    "Sales": [],
+    "Scheduling request": [],
+    "School": [],
+    "School Licenses": [],
+    "Screener": [],
+    "Signing in": [
+      "Google",
+      "Password Reset"
+    ],
+    "Site License": [],
+    "Spark Studio": [],
+    "Star": [],
+    "Student": [],
+    "Student Status": [],
+    "Suggestions - Current Entry": [],
+    "Suggestions - New Entry": [],
+    "Takeoff": [],
+    "Teacher": [],
+    "Teacher Status": [],
+    "Test Prep": [],
+    "Training": [],
+    "Translation Support": [],
+    "Trial extension request": [],
+    "Trials": [],
+    "Troubleshooting": [
+      "Account Changes",
+      "Additional Subjects",
+      "Affiliate requests",
+      "Bug/Technical Issue",
+      "Cancel",
+      "Classroom Memberships",
+      "Password Reset",
+      "Payment options"
+    ],
+    "Typo/Error": [],
+    "Unsubscribe": [],
+    "Unsubscribe_Deletion": [],
+    "Videos": [],
+    "VocabTrainer": [],
+    "i-Ready": []
+  },
+  "Wyzant": {
+    "Account Changes": [],
+    "Cancel": [],
+    "Feedback": [
+      "App",
+      "issue-otherunknown"
+    ],
+    "IXL Auto Email": [],
+    "Partnerships": [],
+    "Question": [
+      "App",
+      "issue-otherunknown"
+    ],
+    "SPAM": [],
+    "Signing in": [],
+    "Wyzant": [
+      "issue-accountreview",
+      "Algorithms",
+      "App",
+      "Bank extra fees",
+      "Bug/Technical Issue",
+      "issue-calendar",
+      "Cancel",
+      "issue-closed",
+      "coupon_issue",
+      "issue-breach",
+      "Dispute Escalation",
+      "Feature Requests",
+      "Fee Submission",
+      "issue-search",
+      "issue-troubleshooting",
+      "GFG (Good Fit Guarantee)",
+      "issue-partnerships",
+      "instant_book_new",
+      "issue-ita",
+      "issue-ixl",
+      "issue-jobs",
+      "issue-lesson",
+      "Manager Escalation",
+      "issue-messaging",
+      "miami-dade_partnership",
+      "issue-app",
+      "new_subjects",
+      "issue-newuser",
+      "issue-nonuser",
+      "No Reply",
+      "issue-onlinefirst",
+      "issue-online",
+      "issue-onlinebugs",
+      "issue-otherunknown",
+      "issue-payment",
+      "issue-platformfee",
+      "Profile Review Team Escalation",
+      "issue-resources",
+      "Rosetta Stone Collaboration",
+      "sfusd_partnership",
+      "issue-servicefee",
+      "issue-spam",
+      "issue-studentaccount",
+      "Tax",
+      "issue-tax",
+      "issue-tutoraccount",
+      "issue-application",
+      "issue-tutorsuccess",
+      "issue-tutorprofile",
+      "issue-spotlight_videos",
+      "issue-tutorstudentrelations",
+      "Student Account Deletion Request",
+      "Wyzant Tutor Account Deletion Request"
+    ],
+    "Wyzant Potential Bug": [
+      "issue-accountreview",
+      "Algorithms",
+      "App",
+      "Bank extra fees",
+      "Bug/Technical Issue",
+      "issue-calendar",
+      "Cancel",
+      "issue-closed",
+      "coupon_issue",
+      "issue-breach",
+      "Dispute Escalation",
+      "Feature Requests",
+      "Fee Submission",
+      "issue-search",
+      "issue-troubleshooting",
+      "GFG (Good Fit Guarantee)",
+      "issue-partnerships",
+      "instant_book_new",
+      "issue-ita",
+      "issue-ixl",
+      "issue-jobs",
+      "issue-lesson",
+      "Manager Escalation",
+      "issue-messaging",
+      "miami-dade_partnership",
+      "issue-app",
+      "new_subjects",
+      "issue-newuser",
+      "issue-nonuser",
+      "No Reply",
+      "issue-onlinefirst",
+      "issue-online",
+      "issue-onlinebugs",
+      "issue-otherunknown",
+      "issue-payment",
+      "issue-platformfee",
+      "Profile Review Team Escalation",
+      "issue-resources",
+      "Rosetta Stone Collaboration",
+      "sfusd_partnership",
+      "issue-servicefee",
+      "issue-spam",
+      "issue-studentaccount",
+      "Tax",
+      "issue-tax",
+      "issue-tutoraccount",
+      "issue-application",
+      "issue-tutorsuccess",
+      "issue-tutorprofile",
+      "issue-spotlight_videos",
+      "issue-tutorstudentrelations"
+    ],
+    "Wyzant Problem Ticket": [
+      "issue-accountreview",
+      "Algorithms",
+      "App",
+      "Bank extra fees",
+      "Bug/Technical Issue",
+      "issue-calendar",
+      "Cancel",
+      "issue-closed",
+      "coupon_issue",
+      "issue-breach",
+      "Dispute Escalation",
+      "Feature Requests",
+      "Fee Submission",
+      "issue-search",
+      "issue-troubleshooting",
+      "GFG (Good Fit Guarantee)",
+      "issue-partnerships",
+      "instant_book_new",
+      "issue-ita",
+      "issue-ixl",
+      "issue-jobs",
+      "issue-lesson",
+      "Manager Escalation",
+      "issue-messaging",
+      "miami-dade_partnership",
+      "issue-app",
+      "new_subjects",
+      "issue-newuser",
+      "issue-nonuser",
+      "No Reply",
+      "issue-onlinefirst",
+      "issue-online",
+      "issue-onlinebugs",
+      "issue-otherunknown",
+      "issue-payment",
+      "issue-platformfee",
+      "Profile Review Team Escalation",
+      "issue-resources",
+      "Rosetta Stone Collaboration",
+      "sfusd_partnership",
+      "issue-servicefee",
+      "issue-spam",
+      "issue-studentaccount",
+      "Tax",
+      "issue-tax",
+      "issue-tutoraccount",
+      "issue-application",
+      "issue-tutorsuccess",
+      "issue-tutorprofile",
+      "issue-spotlight_videos",
+      "issue-tutorstudentrelations"
+    ]
+  }
+}

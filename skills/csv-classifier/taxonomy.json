@@ -1,0 +1,206 @@
+{
+  "version": "2026-03-24",
+  "description": "Consolidated Type/SubType taxonomy for support ticket classification. Types and SubTypes must be used verbatim — no invention, no modification.",
+  "types": [
+    {
+      "type": "Access",
+      "subtypes": [
+        "Login",
+        "Password Reset",
+        "SSO",
+        "Verify Email",
+        "Mobile App Login",
+        "Account Locked Coverage"
+      ]
+    },
+    {
+      "type": "Account Management",
+      "subtypes": [
+        "Account Changes",
+        "Account Deletion",
+        "Multiple Accounts",
+        "Replace Profile",
+        "Remove CC Info",
+        "Account Lifecycle Admin Changes"
+      ]
+    },
+    {
+      "type": "Billing",
+      "subtypes": [
+        "Payment Questions",
+        "Refunds",
+        "Invoices",
+        "Renewals",
+        "Cancellations",
+        "Subscriptions",
+        "Trials",
+        "Tax",
+        "Alternative Payments"
+      ]
+    },
+    {
+      "type": "Licensing",
+      "subtypes": [
+        "Trials",
+        "Site",
+        "School",
+        "Classroom",
+        "Homeschool",
+        "Family",
+        "Premium",
+        "Basic",
+        "Orders",
+        "Procurement",
+        "School Add-on",
+        "Flexible Package"
+      ]
+    },
+    {
+      "type": "Implementation",
+      "subtypes": [
+        "Onboarding",
+        "Roster Import",
+        "Roster Issues",
+        "Initial Setup",
+        "New Semester Sync",
+        "Manual Sync",
+        "Auto Roster Workflow",
+        "Clever",
+        "Classlink",
+        "Student Account Setup",
+        "Teacher Account Setup",
+        "Co-Teaching Coverage"
+      ]
+    },
+    {
+      "type": "Integrations",
+      "subtypes": [
+        "Clever Data Exchange",
+        "Classlink",
+        "OneRoster SFTP Reset",
+        "Assessment Platform Integrations",
+        "Data Import Issue",
+        "Data Export Issue"
+      ]
+    },
+    {
+      "type": "Product Features",
+      "subtypes": [
+        "Focus Mode",
+        "Games",
+        "Dictionary",
+        "VocabTrainer",
+        "Quiz Library",
+        "Filtering",
+        "Dark Mode",
+        "Daily Practice Limit",
+        "Progress Tracker Coverage"
+      ]
+    },
+    {
+      "type": "Technical Issues",
+      "subtypes": [
+        "Bug",
+        "Question",
+        "Failed File",
+        "Bundle Overflow",
+        "Number Changes",
+        "Mobile App Issues",
+        "Desktop Edition",
+        "iTunes Coverage"
+      ]
+    },
+    {
+      "type": "Curriculum Content",
+      "subtypes": [
+        "Content Feedback",
+        "Feature Request",
+        "New Subject",
+        "New Level",
+        "Curriculum",
+        "Algorithms",
+        "Foreign Languages",
+        "Middle School Resources",
+        "High School Resources",
+        "Elementary School Resources",
+        "Higher-Ed Resources",
+        "Adult Learning Resources"
+      ]
+    },
+    {
+      "type": "Assessments",
+      "subtypes": [
+        "Reading-Math Screener",
+        "Math Benchmark",
+        "Common Assessments",
+        "Diagnostic-only",
+        "Analytics",
+        "Notification Center",
+        "Data Request"
+      ]
+    },
+    {
+      "type": "Sales",
+      "subtypes": [
+        "Quotes",
+        "Request for Proposal",
+        "Pricing Questions",
+        "Discount",
+        "Trial Request",
+        "Partnership Requests",
+        "Sales Inquiry"
+      ]
+    },
+    {
+      "type": "Data Compliance",
+      "subtypes": [
+        "GDPR",
+        "Data Privacy",
+        "Vendor Requests",
+        "IP Block",
+        "Data Breach",
+        "Fraud",
+        "SPAM",
+        "Unsubscribe"
+      ]
+    },
+    {
+      "type": "Multiplication.com",
+      "subtypes": [
+        "General",
+        "Jam",
+        "Bowl",
+        "Takeoff",
+        "Spark Studio",
+        "Bug Bounty"
+      ]
+    },
+    {
+      "type": "Escalations",
+      "subtypes": [
+        "Manager Escalation",
+        "Paywall Frustration",
+        "Internal"
+      ]
+    },
+    {
+      "type": "Product",
+      "subtypes": [
+        "Evan Moore",
+        "Carson Dellosa",
+        "MyTutor",
+        "TeachersPayTeachers TPT",
+        "Wyzant"
+      ]
+    },
+    {
+      "type": "Misc",
+      "subtypes": [
+        "Salesforce Support",
+        "No Info",
+        "Incomplete",
+        "Duplicate"
+      ]
+    }
+  ]
+}
